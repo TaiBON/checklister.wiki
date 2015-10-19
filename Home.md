@@ -1,4 +1,4 @@
-## namelist-generator (NGenerator) 的 wiki
+## checklister 的 wiki
 
 ### 文件 Documentation
 
