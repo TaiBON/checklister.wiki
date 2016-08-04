@@ -4,12 +4,23 @@
 
 * 已確認 64 個目及 416 科
 
-## 資料庫更新
+### 1. 目的更動
+
+* 單科目(monofamilial orders)，像是毛瓣花目(Dasypogonales)和清風藤目(Sabiales)在 APG IV 中已被整併
+
+### 2. 科的更動
+
+__單子葉植物__
+
+* 原 APGIII 毛瓣花目之毛瓣花科(Dasypogonaceae)併入棕櫚目中(Arecales)
+* 原 APGIII 清風藤目中的清風藤科(Sabiaceae)併入山龍眼目中
+
+## 3. 資料庫更新細節
 
 * 將 LAPG 科的編號對應至資料表中
 * 和 APGIV 做對照
 
-## Reference:
+## 4. Reference:
 
 * The Angiosperm Phylogeny Group. (2016). An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG IV. Botanical Journal of the Linnean Society, 181(1), 1–20. http://doi.org/10.1111/boj.12385
 
