@@ -16,3 +16,7 @@
 * [Flora of Taiwan 2nd Edition 中有問題的物種清單](floratw_question_sp)
 
 * [難讀之植物名列表](plant_name_pron)
+
+### 資料庫說明
+
+* [植群資料庫說明](nvdimp_doc)
