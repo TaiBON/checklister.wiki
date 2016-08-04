@@ -15,6 +15,8 @@
 | 鎖陽目   | Cynomoriales  |
 | 鉤葯茶目 | Oncothecales  |
 
+* APG IV 新承認的目: 二歧草目(Vahliales), 紫草目(Boraginales), 念珠葯目(Metteniusales), 茶茱萸目(Icacinales)
+
 ### 2. 科的更動
 
 __單子葉植物__
