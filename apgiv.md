@@ -97,10 +97,7 @@ APG IV 的目及其支序
 
 __單子葉植物__
 
-* 原 APGIII 毛瓣花目之毛瓣花科(Dasypogonaceae)併入棕櫚目(Arecales)中
-* 原 APGIII 清風藤目中的清風藤科(Sabiaceae)併入山龍眼目(Proteales)中
-* 鎖陽目中的鎖陽目科(Cynomoriaceae)併入虎耳草目(Saxifragales)中
-* 鉤葯茶目中的鉤葯茶科(Oncothecaceae)併入茶茱萸目(Icacinales)中
+* 原 APG III 毛瓣花目之毛瓣花科(Dasypogonaceae)併入棕櫚目(Arecales)中
 * 禾本目中的刷柱草科(Anarthriaceae)及刺鱗草科(Centrolepidaceae)合併至帚燈草科(Restionaceae)
 * 命名的問題：金穗花科(Asphodelaceae Juss. _nom. cons. prop._ 提議為保留名)取代黃脂木科(Xanthorrhoeaceae Dumort)合併，將在 2017 XIX International Botanical Congress 中確定。
 
@@ -111,9 +108,13 @@ __「雙子葉植物」__
 * 十萼花目(Huerteales)新增紅毛椴科(Petenaeaceae)
 * 節蒴木科(Borthwickiaceae)、斑果藤科(Stixidaceae Doweld, as ‘Stixaceae' Liebm.)合併至十字花目中的木樨草科(Resedaceae)
 * 石竹目(Caryopyllaceae)中新增了燈粟草科(Macarthuriaceae)、鬼椒草科(Microteaceae)、蓬粟草科(Kewaceae)及蒜香草科(Petiveriaceae)	
-
-
-
+* 山茱萸目(Cornales)新增藍果樹科(Nyssaceae)
+* 鉤葯茶目中的鉤葯茶科(Oncothecaceae)併入茶茱萸目(Icacinales)中
+* 唇形目中新增通泉科(Mazaceae)
+* 鎖陽目中的鎖陽目科(Cynomoriaceae)併入虎耳草目(Saxifragales)中
+* 原 APG III 清風藤目中的清風藤科(Sabiaceae)併入山龍眼目(Proteales)中
+* 紫草科在 APG IV 處理成一個廣義科(_sensu lato_)，包含狹義(_sensu stricto_)的刺鐘花科(Codonaceae), 破布子科
+(Cordiaceae), 厚殼樹科(Ehretiaceae), 蓋裂寄生科(Lennoaceae), 蒴紫草科(Wellstediaceae), 天芥菜科(Heliotropiaceae), 水葉草科(Hydrophyllaceae) 以及 _Nama_ 支序等。
 
 ## 3. 資料庫更新細節
 
