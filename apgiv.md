@@ -17,6 +17,82 @@
 
 * APG IV 新承認的目: 二歧草目(Vahliales), 紫草目(Boraginales), 念珠葯目(Metteniusales), 茶茱萸目(Icacinales)
 
+APG IV 的目及其支序
+
+| order_id | order_apgiii |  order_zh        | order_id_apgiv | clades_apgiv | clades_apgiv_zh | note |
+| -------- | ------------ | ---------------- | -------------- | ------------ | --------------- | ---- |
+|  1 | [Amborellales](http://www.tropicos.org/NameSearch.aspx?name=Amborellales)     | 無油樟目           |   1 | Anita           | 被子植物基群       |               |
+|  2 | [Nymphaeales](http://www.tropicos.org/NameSearch.aspx?name=Nymphaeales)      | 睡蓮目             |   2 | Anita           | 被子植物基群       |               |
+|  3 | [Austrobaileyales](http://www.tropicos.org/NameSearch.aspx?name=Austrobaileyales) | 木蘭藤目           |   3 | Anita           | 被子植物基群       |               |
+|  4 | [Canellales](http://www.tropicos.org/NameSearch.aspx?name=Canellales)       | 白樟目             |   4 | Magnoliids      | 木蘭類植物         |               |
+|  5 | [Piperales](http://www.tropicos.org/NameSearch.aspx?name=Piperales)        | 胡椒目             |   5 | Magnoliids      | 木蘭類植物         |               |
+|  6 | [Magnoliales](http://www.tropicos.org/NameSearch.aspx?name=Magnoliales)      | 木蘭目             |   6 | Magnoliids      | 木蘭類植物         |               |
+|  7 | [Laurales](http://www.tropicos.org/NameSearch.aspx?name=Laurales)         | 樟目               |   7 | Magnoliids      | 木蘭類植物         |               |
+|  8 | [Chloranthales](http://www.tropicos.org/NameSearch.aspx?name=Chloranthales)    | 金粟蘭目           |   8 | independent     | 獨立的支序         |               |
+|  9 | [Acorales](http://www.tropicos.org/NameSearch.aspx?name=Acorales)         | 菖蒲目             |   9 | Monocots        | 單子葉植物         |               |
+| 10 | [Alismatales](http://www.tropicos.org/NameSearch.aspx?name=Alismatales)      | 澤瀉目             |  10 | Monocots        | 單子葉植物         |               |
+| 11 | [Petrosaviales](http://www.tropicos.org/NameSearch.aspx?name=Petrosaviales)    | 無葉蓮目           |  11 | Monocots        | 單子葉植物         |               |
+| 12 | [Dioscoreales](http://www.tropicos.org/NameSearch.aspx?name=Dioscoreales)     | 薯蕷目             |  12 | Monocots        | 單子葉植物         |               |
+| 13 | [Pandanales](http://www.tropicos.org/NameSearch.aspx?name=Pandanales)       | 露兜樹目           |  13 | Monocots        | 單子葉植物         |               |
+| 14 | [Liliales](http://www.tropicos.org/NameSearch.aspx?name=Liliales)         | 百合目             |  14 | Monocots        | 單子葉植物         |               |
+| 15 | [Asparagales](http://www.tropicos.org/NameSearch.aspx?name=Asparagales)      | 天門冬目           |  15 | Monocots        | 單子葉植物         |               |
+| 16 | [Arecales](http://www.tropicos.org/NameSearch.aspx?name=Arecales)         | 棕櫚目             |  16 | Commelinids     | 鴨跖草類植物       |               |
+| 17 | [Commelinales](http://www.tropicos.org/NameSearch.aspx?name=Commelinales)     | 鴨跖草目           |  17 | Commelinids     | 鴨跖草類植物       |               |
+| 18 | [Zingiberales](http://www.tropicos.org/NameSearch.aspx?name=Zingiberales)     | 薑目               |  18 | Commelinids     | 鴨跖草類植物       |               |
+| 19 | [Dasypogonales](http://www.tropicos.org/NameSearch.aspx?name=Dasypogonales)    | 毛瓣花目           |     |                 |                    | APG IV 已移除 |
+| 20 | [Poales](http://www.tropicos.org/NameSearch.aspx?name=Poales)           | 禾本目             |  19 | Commelinids     | 鴨跖草類植物       |               |
+| 21 | [Ceratophyllales](http://www.tropicos.org/NameSearch.aspx?name=Ceratophyllales)  | 金魚藻目           |  20 | Probable sister of Eudicots          | 可能是真雙子葉類植物的姊妹群 |			|
+| 22 | [Ranunculales](http://www.tropicos.org/NameSearch.aspx?name=Ranunculales)     | 毛茛目             |  21 | Eudicots        | 真雙子葉類植物     |               |
+| 23 | [Sabiales](http://www.tropicos.org/NameSearch.aspx?name=Sabiales)         | 清風藤目           |     |                 |                    | APG IV 已移除 |
+| 24 | [Proteales](http://www.tropicos.org/NameSearch.aspx?name=Proteales)        | 山龍眼目           |  22 | Eudicots        | 真雙子葉類植物     |			      |
+| 25 | [Trochodendrales](http://www.tropicos.org/NameSearch.aspx?name=Trochodendrales)  | 昆欄樹目           |  23 | Eudicots        | 真雙子葉類植物     |			      |
+| 26 | [Buxales](http://www.tropicos.org/NameSearch.aspx?name=Buxales)          | 黃楊目             |  24 | Eudicots        | 真雙子葉類植物     |			      |
+| 27 | [Gunnerales](http://www.tropicos.org/NameSearch.aspx?name=Gunnerales)       | 大葉草目           |  25 | Core Eudico     | 核心真雙子葉類植物 |			      |
+| 28 | [Dilleniales](http://www.tropicos.org/NameSearch.aspx?name=Dilleniales)      | 第倫桃目           |  26 | Core Eudico     | 核心真雙子葉類植物 |			      |
+| 29 | [Saxifragales](http://www.tropicos.org/NameSearch.aspx?name=Saxifragales)     | 虎耳草目           |  27 | Superrosids     | 超薔薇類植物       |			      |
+| 30 | [Cynomoriales](http://www.tropicos.org/NameSearch.aspx?name=Cynomoriales)     | 鎖陽目             |     |                 |                    | APG IV 已移除 |
+| 31 | [Vitales](http://www.tropicos.org/NameSearch.aspx?name=Vitales)          | 葡萄目             |  28 | Rosids          | 薔薇類植物         |			      |
+| 32 | [Zygophyllales](http://www.tropicos.org/NameSearch.aspx?name=Zygophyllales)    | 蒺藜目             |  29 | Fabids          | 豆類植物           |			      |
+| 33 | [Fabales](http://www.tropicos.org/NameSearch.aspx?name=Fabales)          | 豆目               |  30 | Fabids          | 豆類植物           |			      |
+| 34 | [Rosales](http://www.tropicos.org/NameSearch.aspx?name=Rosales)          | 薔薇目             |  31 | Fabids          | 豆類植物           |			      |
+| 35 | [Fagales](http://www.tropicos.org/NameSearch.aspx?name=Fagales)          | 殼斗目             |  32 | Fabids          | 豆類植物           |			      |
+| 36 | [Cucurbitales](http://www.tropicos.org/NameSearch.aspx?name=Cucurbitales)     | 瓜目               |  33 | Fabids          | 豆類植物           |			      |
+| 37 | [Celastrales](http://www.tropicos.org/NameSearch.aspx?name=Celastrales)      | 衛矛目             |  34 | Fabids          | 豆類植物           |			      |
+| 38 | [Oxalidales](http://www.tropicos.org/NameSearch.aspx?name=Oxalidales)       | 酢漿草目           |  35 | Fabids          | 豆類植物           |			      |
+| 39 | [Malpighiales](http://www.tropicos.org/NameSearch.aspx?name=Malpighiales)     | 黃褥花目           |  36 | Fabids          | 豆類植物           |			      |
+| 40 | [Geraniales](http://www.tropicos.org/NameSearch.aspx?name=Geraniales)       | 牻牛兒苗目         |  37 | Malvids         | 錦葵類植物         |			      |
+| 41 | [Myrtales](http://www.tropicos.org/NameSearch.aspx?name=Myrtales)         | 桃金孃目           |  38 | Malvids         | 錦葵類植物         |			      |
+| 42 | [Crossosomatales](http://www.tropicos.org/NameSearch.aspx?name=Crossosomatales)  | 流蘇子目           |  39 | Malvids         | 錦葵類植物         |			      |
+| 43 | [Picramniales](http://www.tropicos.org/NameSearch.aspx?name=Picramniales)     | 美洲苦木目         |  40 | Malvids         | 錦葵類植物         |			      |
+| 44 | [Sapindales](http://www.tropicos.org/NameSearch.aspx?name=Sapindales)       | 無患子目           |  42 | Malvids         | 錦葵類植物         |			      |
+| 45 | [Huerteales](http://www.tropicos.org/NameSearch.aspx?name=Huerteales)       | 十萼花目           |  41 | Malvids         | 錦葵類植物         |			      |
+| 46 | [Malvales](http://www.tropicos.org/NameSearch.aspx?name=Malvales)         | 錦葵目             |  43 | Malvids         | 錦葵類植物         |			      |
+| 47 | [Brassicales](http://www.tropicos.org/NameSearch.aspx?name=Brassicales)      | 十字花目           |  44 | Malvids         | 錦葵類植物         |			      |
+| 48 | [Berberidopsidales](http://www.tropicos.org/NameSearch.aspx?name=Berberidopsidales)| 智利藤目           |  45 | Superasterids   | 超菊類植物         |			      |
+| 49 | [Santalales](http://www.tropicos.org/NameSearch.aspx?name=Santalales)       | 檀香目             |  46 | Superasterids   | 超菊類植物         |			      |
+| 50 | [Caryophyllales](http://www.tropicos.org/NameSearch.aspx?name=Caryophyllales)   | 石竹目             |  47 | Superasterids   | 超菊類植物         |			      |
+| 51 | [Cornales](http://www.tropicos.org/NameSearch.aspx?name=Cornales)         | 山茱萸目           |  48 | Asterids        | 菊類植物           |			      |
+| 52 | [Ericales](http://www.tropicos.org/NameSearch.aspx?name=Ericales)         | 歐石楠目           |  49 | Asterids        | 菊類植物           |			      |
+| 53 | [Oncothecales](http://www.tropicos.org/NameSearch.aspx?name=Oncothecales)     | 鉤葯茶目           |     |                 |                    | APG IV 已移除 |
+| 54 | [Metteniusales](http://www.tropicos.org/NameSearch.aspx?name=Metteniusales)    | 念珠葯目           |  51 | Lamiids         | 唇形類植物         |			      |
+| 55 | [Icacinales](http://www.tropicos.org/NameSearch.aspx?name=Icacinales)       | 茶茱萸目           |  50 | Lamiids         | 唇形類植物         |			      |
+| 56 | [Garryales](http://www.tropicos.org/NameSearch.aspx?name=Garryales)        | 絲纓花目           |  52 | Lamiids         | 唇形類植物         |			      |
+| 57 | [Gentianales](http://www.tropicos.org/NameSearch.aspx?name=Gentianales)      | 龍膽目             |  53 | Lamiids         | 唇形類植物         |			      |
+| 58 | [Vahliales](http://www.tropicos.org/NameSearch.aspx?name=Vahliales)        | 二歧草目           |  55 | Lamiids         | 唇形類植物         |			      |
+| 59 | [Boraginales](http://www.tropicos.org/NameSearch.aspx?name=Boraginales)      | 紫草目             |  54 | Lamiids         | 唇形類植物         |			      |
+| 60 | [Solanales](http://www.tropicos.org/NameSearch.aspx?name=Solanales)        | 茄目               |  56 | Lamiids         | 唇形類植物         |			      |
+| 61 | [Lamiales](http://www.tropicos.org/NameSearch.aspx?name=Lamiales)         | 唇形目             |  57 | Lamiids         | 唇形類植物         |			      |
+| 62 | [Aqifoliales](http://www.tropicos.org/NameSearch.aspx?name=Aqifoliales)      | 冬青目             |  58 | Campanulids     | 桔梗類植物         |			      |
+| 63 | [Asterales](http://www.tropicos.org/NameSearch.aspx?name=Asterales)        | 菊目               |  59 | Campanulids     | 桔梗類植物         |			      |
+| 64 | [Escalloniales](http://www.tropicos.org/NameSearch.aspx?name=Escalloniales)    | 吊片果目           |  60 | Campanulids     | 桔梗類植物         |			      |
+| 65 | [Bruniales](http://www.tropicos.org/NameSearch.aspx?name=Bruniales)        | 鱗葉樹目           |  61 | Campanulids     | 桔梗類植物         |			      |
+| 66 | [Paracryphiales](http://www.tropicos.org/NameSearch.aspx?name=Paracryphiales)   | 盔瓣花目           |  62 | Campanulids     | 桔梗類植物         |			      |
+| 67 | [Dipsacales](http://www.tropicos.org/NameSearch.aspx?name=Dipsacales)       | 川續斷目           |  63 | Campanulids     | 桔梗類植物         |			      |
+| 68 | [Apiales](http://www.tropicos.org/NameSearch.aspx?name=Apiales)          | 繖形目             |  64 | Campanulids     | 桔梗類植物         |			      |
+
+*) 註：連結為密蘇里植物園(Missouri Botanical Garden)的 [Tropicos](http://tropicos.org) 資料庫
+
+
 ### 2. 科的更動
 
 __單子葉植物__
