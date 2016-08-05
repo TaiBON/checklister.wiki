@@ -95,6 +95,8 @@ APG IV 的目及其支序
 
 ### 2. 科的更動
 
+[LAPG III 及 APG IV 科的對照](https://gist.github.com/mutolisp/2a60444a0ff54dcaeccea15de96131bb)
+
 __單子葉植物__
 
 * 原 APG III 毛瓣花目之毛瓣花科(Dasypogonaceae)併入棕櫚目(Arecales)中
