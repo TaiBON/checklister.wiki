@@ -122,16 +122,16 @@ __「雙子葉植物」__
 
 note: 比對密蘇里植物園 [Tropicos](http://tropicos.org) 資料庫
 
-| tropicos_id   | genus             | genus_zh   | family_apg3      | family_apg4   | note |
-|---------------|-------------------|------------|------------------|---------------| ---- |
-| 40029181      | Dianella          | 桔梗蘭屬   | Xanthorrhoeaceae | Asphodelaceae |        |
-| 40023307      | Hemerocallis      | 萱草屬     | Xanthorrhoeaceae | Asphodelaceae |        |
-| 40010612      | Aloe              | 蘆薈屬     | Xanthorrhoeaceae | Asphodelaceae |        |
-| 50117830      | Heteropolygonatum | 異黃精屬   | Asparagaceae     | Liliaceae     | 待確認  |
-| 40000292      | Camptotheca       | 喜樹屬     | Cornaceae        | Nyssaceae     |        |
-| 40026193      | Rivina            | 珊瑚珠屬   | Phytolaccaceae   | Petiveriaceae |        |
+| tropicos namecode                               | genus             | genus_zh   | family_apg3      | family_apg4   | note  |
+|-------------------------------------------------|-------------------|------------|------------------|---------------|------ |
+| [40029181](http://tropicos.org/Name/40029181)    | Dianella          | 桔梗蘭屬   | Xanthorrhoeaceae | Asphodelaceae |     |   
+| [40023307](http://tropicos.org/Name/40023307)    | Hemerocallis      | 萱草屬     | Xanthorrhoeaceae | Asphodelaceae |     |   
+| [40010612](http://tropicos.org/Name/40010612)    | Aloe              | 蘆薈屬     | Xanthorrhoeaceae | Asphodelaceae |     |   
+| [50117830](http://tropicos.org/Name/50117830)    | Heteropolygonatum | 異黃精屬   | Asparagaceae     | Liliaceae     | 待確認    |   
+| [40000292](http://tropicos.org/Name/40000292)    | Camptotheca       | 喜樹屬     | Cornaceae        | Nyssaceae     |     |   
+| [40026193](http://tropicos.org/Name/40026193)    | Rivina            | 珊瑚珠屬   | Phytolaccaceae   | Petiveriaceae |     |                                                                                                                                        
 
-
+[csv](https://gist.github.com/mutolisp/b4d4dfe47f53e437dd7ea627e022757a)
 
 
 
