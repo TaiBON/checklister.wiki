@@ -118,7 +118,24 @@ __「雙子葉植物」__
 * 紫草科在 APG IV 處理成一個廣義科(_sensu lato_)，包含狹義(_sensu stricto_)的刺鐘花科(Codonaceae), 破布子科
 (Cordiaceae), 厚殼樹科(Ehretiaceae), 蓋裂寄生科(Lennoaceae), 蒴紫草科(Wellstediaceae), 天芥菜科(Heliotropiaceae), 水葉草科(Hydrophyllaceae) 以及 _Nama_ 支序等。
 
-## 3. 資料庫更新細節
+## 3. 臺灣維管束植物中(含目前的外來入侵、歸化、栽培植物等)，被子植物屬的更動
+
+note: 比對密蘇里植物園 [Tropicos](http://tropicos.org) 資料庫
+
+| tropicos_id   | genus             | genus_zh   | family_apg3      | family_apg4   | note |
+|---------------|-------------------|------------|------------------|---------------| ---- |
+| 40029181      | Dianella          | 桔梗蘭屬   | Xanthorrhoeaceae | Asphodelaceae |        |
+| 40023307      | Hemerocallis      | 萱草屬     | Xanthorrhoeaceae | Asphodelaceae |        |
+| 40010612      | Aloe              | 蘆薈屬     | Xanthorrhoeaceae | Asphodelaceae |        |
+| 50117830      | Heteropolygonatum | 異黃精屬   | Asparagaceae     | Liliaceae     | 待確認  |
+| 40000292      | Camptotheca       | 喜樹屬     | Cornaceae        | Nyssaceae     |        |
+| 40026193      | Rivina            | 珊瑚珠屬   | Phytolaccaceae   | Petiveriaceae |        |
+
+
+
+
+
+## 4. 資料庫更新細節
 
 * 將 LAPG 科的編號對應至資料表中
 * 和 APGIV 做對照
