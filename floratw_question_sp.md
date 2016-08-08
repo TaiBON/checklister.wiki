@@ -470,79 +470,79 @@ Cynodon plectostachyum (Cynodon 是陽性屬名)
 
 黃繡球蘭，學名不合法，改用 Cleisostoma acuminatum
 
-臺灣黃精，分類異動為 Heteropolygonatum altelobatum
+臺灣黃精，分類異動為 Heteropolygonatum altelobatum (新組合名，參考Ann. Bot. Fennici 50: 91–94)
 
-星蕨屬(Microsorum)
-[ ] http://tai2.ntu.edu.tw/PlantInfo/species-name.php?code=628%20042%2006%201叢立馬唐 var. reticulmis -> recticulmis，參考文獻：http://ci.nii.ac.jp/els/110003760761.pdf?id=ART0004972519&type=pdf&lang=en&host=cinii&order_no=&ppv_type=0&lang_sw=&no=1443415901&cp=
-[ ] 孔穎臭根子草，nom. inval., ref. to basionym not full and direct (Art. 33.3) 改為 Bothriochloa bladhii var. punctata
-[ ] 毛野古草 Arundinella pubescence -> A. pubescens http://ci.nii.ac.jp/els/110003761322.pdf?id=ART0004973011&type=pdf&lang=en&host=cinii&order_no=&ppv_type=0&lang_sw=&no=1443418248&cp=
-[ ] 鞭毛玉鳳蘭 裸名(nom. nud.)
-[ ] 鴛鴦湖燈心草 Juncus tobdenii -> J. tobdeniorum，學名是為了紀念  Tashi Tobden & Wangyal Tobden 兩個人，所以根據 ICN Art. 60.12 and Rec.60C.1(b), Melbourne Code.，從 tobdenii 更正為 tobdeniorum
-[ ] 貝氏鹽藻 Halophila beccari -> H. beccarii
-[ ] 油薹 Carex satzumensis -> C. satsumensis
-[ ] 紫葉美人蕉  Canna warscewiczii -> Canna warszewiczii
-[ ] 阿里山假寶鐸花 Disporopsis fuscopicota var. arisanensis  -> Disporopsis fuscopicta var. arisanensis
-[ ] 臺北堇菜 Viola nagasawai -> V. nagasawae ICN Art. 60.12 and Rec. 60C.1(a),
-[ ] 普萊氏堇菜 Viola nagasawai var. pricei -> V. nagasawae  var. pricei
-[ ] 烏皮九芎 Styrax formosana -> S. formosanus |陽性
-[ ] 恆春野茉莉 S. formosana var. hayataina -> S. formosanus var. hayatainus
-[ ] 蘭嶼野茉莉 S. japonica var. kotoensis -> S. japonicus var. kotoensis
-[ ] 紅皮 Styrax suberifolia -> S. suberifolius
-[ ] 紅果深柱夢草  Nertera granadense -> N. granadensis
-[ ] 重瓣黃梔花 Gardenia angusta var. ovalifolia -> Gardenia augusta var. ovalifolia
-[ ] 台灣莓 Rubus taiwanicolus -> Rubus taiwanicola
-[ ] 柳氏懸鉤子 Rubus liuii -> Rubus liui |需要再確認原始文獻,  Yang & Lu, Quarterly journal of Chinese forestry 9(2): 111. 1976.
-[ ] 日本翻白草 Potentilla nipponica -> P. niponica
-[ ] 變葉鼠李 Rhamnus kanagusuki -> Rhamnus kanagusukii
-[ ] 菲律賓山桂花 Maesa elmerii -> Maesa elmeri
-[ ] 澤番椒 Deinostema violaceum -> Deinostema violacea|種尾名應為陰性
-[ ] 毛澤番椒 Deinostema adenocaulon -> Deinostema adenocaula|種尾名應為陰性
-[ ] 水社野牡丹 Melastoma intermedia -> Melastoma intermedium|種尾名應為中性
-[ ] 臺灣野牡丹藤 Medinilla hayataina -> Medinilla hayatana
-[ ] 山芝麻 Helicteres augustifolia -> Helicteres angustifolia
-[ ] 木棉 Bombax malabarica -> Bombax malabaricum|種尾名應為中性
-[ ] 擬泥花草 Lindernia vitacea -> Lindernia viatica|typo
-[ ] 尖果母草 Lindernia hyssopioides -> Lindernia hyssopoides
-[ ] 早田氏鼠尾草 Salvia hayatana -> Salvia hayatae
-[ ] 耳葉刺蕊草 Pogostemon auricularia -> Pogostemon auricularius|種尾名應為陽性
-[ ] 頭花香苦草 Hyptis rhomboides -> Hyptis rhomboidea
-[ ] 花蓮海州常山 Clerodendrum ohwi -> Clerodendrum ohwii
-[ ] 烏蘇里聚藻 Myriophyllum ussuriensis -> Myriophyllum ussuriense
-[ ] 旋莢木 Paraboea swinhoii -> Paraboea swinhoei
-[ ] 長蒴苣苔 Didymocarpus anachoreta -> Didymocarpus anachoretus|種尾名應為陽性
-[ ] 盧氏龍膽 Gentiana loureirii  -> Gentiana loureiroi
-[ ] 白花黎豆 Stizolobium cochinchinensis -> Stizolobium cochinchinense|種尾名應為中性
-[ ] 濱槐  Ormocarpum cochinchinensis -> Ormocarpum cochinchinense|種尾名應為中性
-[ ] 細葉山螞蝗 Desmodium gracillium -> Desmodium gracillimum
-[ ] 落花生 Arachis hypogea -> Arachis hypogaea
-[ ] 臺灣土圞兒 Apios taiwanianus -> Apios taiwaniana|種尾名應為陰性
-[ ] 岩大戟 Euphorbia jolkini -> Euphorbia jolkinii
-[ ] 披針葉杜英 Elaeocarpus lancaefolius -> Elaeocarpus lanceifolius
-[ ] 蓬萊胡頹子 Elaeocarpus ohashii -> Elaeocarpus formosensis|nom. superfl., nom. nov. not necessary
-[ ] 薄葉虎皮楠 Daphniphyllum himalaense subsp. macropodum -> Daphniphyllum himalayense subsp. macropodum
-[ ] 槭葉括樓 Trichosanthes laceribracteata -> Trichosanthes laceribractea
-[ ] 穿山龍 Neoalsomitra integrifolia -> Neoalsomitra integrifoliola
-[ ] 南湖大山蠅子草 Silene glabella -> Silene glabellum
-[ ] 金平氏破布子 Cordia aspera subsp. kanehirai -> Cordia aspera subsp. kanehirae
-[ ] 黃山蟹甲草 Parasenecio hwangshanica -> Parasenecio hwangshanicus
-[ ] 半高野帚 Pertya simawai -> Pertya simawae
-[ ] 基隆澤蘭 Eupatorium kiirunense -> Eupatorium kirunense
-[ ] 細川氏薊 Cirsium hosokawae -> Cirsium hosokawai
-[ ] 華參 Sinopanax formosana -> Sinopanax formosanus
-[ ] 台灣五葉參 Pentapanax castanopsisicola -> Pentapanax castanopsidicola
+* 星蕨屬(Microsorum)
+* [ ] http://tai2.ntu.edu.tw/PlantInfo/species-name.php?code=628%20042%2006%201叢立馬唐 var. reticulmis -> recticulmis，參考文獻：http://ci.nii.ac.jp/els/110003760761.pdf?id=ART0004972519&type=pdf&lang=en&host=cinii&order_no=&ppv_type=0&lang_sw=&no=1443415901&cp=
+* [ ] 孔穎臭根子草，nom. inval., ref. to basionym not full and direct (Art. 33.3) 改為 Bothriochloa bladhii var. punctata
+* [ ] 毛野古草 Arundinella pubescence -> A. pubescens http://ci.nii.ac.jp/els/110003761322.pdf?id=ART0004973011&type=pdf&lang=en&host=cinii&order_no=&ppv_type=0&lang_sw=&no=1443418248&cp=
+* [ ] 鞭毛玉鳳蘭 裸名(nom. nud.)
+* [ ] 鴛鴦湖燈心草 Juncus tobdenii -> J. tobdeniorum，學名是為了紀念  Tashi Tobden & Wangyal Tobden 兩個人，所以根據 ICN Art. 60.12 and Rec.60C.1(b), Melbourne Code.，從 tobdenii 更正為 tobdeniorum
+* [ ] 貝氏鹽藻 Halophila beccari -> H. beccarii
+* [ ] 油薹 Carex satzumensis -> C. satsumensis
+* [ ] 紫葉美人蕉  Canna warscewiczii -> Canna warszewiczii
+* [ ] 阿里山假寶鐸花 Disporopsis fuscopicota var. arisanensis  -> Disporopsis fuscopicta var. arisanensis
+* [ ] 臺北堇菜 Viola nagasawai -> V. nagasawae ICN Art. 60.12 and Rec. 60C.1(a),
+* [ ] 普萊氏堇菜 Viola nagasawai var. pricei -> V. nagasawae  var. pricei
+* [ ] 烏皮九芎 Styrax formosana -> S. formosanus |陽性
+* [ ] 恆春野茉莉 S. formosana var. hayataina -> S. formosanus var. hayatainus
+* [ ] 蘭嶼野茉莉 S. japonica var. kotoensis -> S. japonicus var. kotoensis
+* [ ] 紅皮 Styrax suberifolia -> S. suberifolius
+* [ ] 紅果深柱夢草  Nertera granadense -> N. granadensis
+* [ ] 重瓣黃梔花 Gardenia angusta var. ovalifolia -> Gardenia augusta var. ovalifolia
+* [ ] 台灣莓 Rubus taiwanicolus -> Rubus taiwanicola
+* [ ] 柳氏懸鉤子 Rubus liuii -> Rubus liui |需要再確認原始文獻,  Yang & Lu, Quarterly journal of Chinese forestry 9(2): 111. 1976.
+* [ ] 日本翻白草 Potentilla nipponica -> P. niponica
+* [ ] 變葉鼠李 Rhamnus kanagusuki -> Rhamnus kanagusukii
+* [ ] 菲律賓山桂花 Maesa elmerii -> Maesa elmeri
+* [ ] 澤番椒 Deinostema violaceum -> Deinostema violacea|種尾名應為陰性
+* [ ] 毛澤番椒 Deinostema adenocaulon -> Deinostema adenocaula|種尾名應為陰性
+* [ ] 水社野牡丹 Melastoma intermedia -> Melastoma intermedium|種尾名應為中性
+* [ ] 臺灣野牡丹藤 Medinilla hayataina -> Medinilla hayatana
+* [ ] 山芝麻 Helicteres augustifolia -> Helicteres angustifolia
+* [ ] 木棉 Bombax malabarica -> Bombax malabaricum|種尾名應為中性
+* [ ] 擬泥花草 Lindernia vitacea -> Lindernia viatica|typo
+* [ ] 尖果母草 Lindernia hyssopioides -> Lindernia hyssopoides
+* [ ] 早田氏鼠尾草 Salvia hayatana -> Salvia hayatae
+* [ ] 耳葉刺蕊草 Pogostemon auricularia -> Pogostemon auricularius|種尾名應為陽性
+* [ ] 頭花香苦草 Hyptis rhomboides -> Hyptis rhomboidea
+* [ ] 花蓮海州常山 Clerodendrum ohwi -> Clerodendrum ohwii
+* [ ] 烏蘇里聚藻 Myriophyllum ussuriensis -> Myriophyllum ussuriense
+* [ ] 旋莢木 Paraboea swinhoii -> Paraboea swinhoei
+* [ ] 長蒴苣苔 Didymocarpus anachoreta -> Didymocarpus anachoretus|種尾名應為陽性
+* [ ] 盧氏龍膽 Gentiana loureirii  -> Gentiana loureiroi
+* [ ] 白花黎豆 Stizolobium cochinchinensis -> Stizolobium cochinchinense|種尾名應為中性
+* [ ] 濱槐  Ormocarpum cochinchinensis -> Ormocarpum cochinchinense|種尾名應為中性
+* [ ] 細葉山螞蝗 Desmodium gracillium -> Desmodium gracillimum
+* [ ] 落花生 Arachis hypogea -> Arachis hypogaea
+* [ ] 臺灣土圞兒 Apios taiwanianus -> Apios taiwaniana|種尾名應為陰性
+* [ ] 岩大戟 Euphorbia jolkini -> Euphorbia jolkinii
+* [ ] 披針葉杜英 Elaeocarpus lancaefolius -> Elaeocarpus lanceifolius
+* [ ] 蓬萊胡頹子 Elaeocarpus ohashii -> Elaeocarpus formosensis|nom. superfl., nom. nov. not necessary
+* [ ] 薄葉虎皮楠 Daphniphyllum himalaense subsp. macropodum -> Daphniphyllum himalayense subsp. macropodum
+* [ ] 槭葉括樓 Trichosanthes laceribracteata -> Trichosanthes laceribractea
+* [ ] 穿山龍 Neoalsomitra integrifolia -> Neoalsomitra integrifoliola
+* [ ] 南湖大山蠅子草 Silene glabella -> Silene glabellum
+* [ ] 金平氏破布子 Cordia aspera subsp. kanehirai -> Cordia aspera subsp. kanehirae
+* [ ] 黃山蟹甲草 Parasenecio hwangshanica -> Parasenecio hwangshanicus
+* [ ] 半高野帚 Pertya simawai -> Pertya simawae
+* [ ] 基隆澤蘭 Eupatorium kiirunense -> Eupatorium kirunense
+* [ ] 細川氏薊 Cirsium hosokawae -> Cirsium hosokawai
+* [ ] 華參 Sinopanax formosana -> Sinopanax formosanus
+* [ ] 台灣五葉參 Pentapanax castanopsisicola -> Pentapanax castanopsidicola
 
- 45 564|Asplenium adiantum-nigrum|Asplenium adiantum-nigrum L.|26602479
- 46 519|Cornopteris decurrenti-alata|Cornopteris decurrenti-alata (Hook.) Nakai|26609001
- 47 534|Diplazium conterminum|Diplazium conterminum Christ|26611488
- 48 548|Diplazium okinawaense|Diplazium okinawaense Tagawa|26611489
- 49 655|Microsorum scolopendria|Microsorum scolopendria (Burm. f.) Copel.|26600232
- 50 661|Polypodium atkinsonii|Polypodium atkinsonii C. Chr.|26623527
- 51 671|Pyrrosia matsudai|Pyrrosia matsudai (Hayata) Tagawa|50051180
- 52 488|Athyrium delavayi|Athyrium delavayi Christ|26618293
- 53 512|Athyrium silvicola|Athyrium silvicola Tagawa|26611411
- 54 2089|Rhus javanica var. roxburghii|Rhus javanica var. roxburghii (DC.) Rehd. & E.H. Wilson|1301122
- 55 2094|Schinus terebinthifolia|Schinus terebinthifolia Raddi|1300216
- 56 2096|Semecarpus gigantifolius|Semecarpus gigantifolius Vidal|1301208
- 57 2820|Anodendron benthamianum|Anodendron benthamianum Hemsl.|1806045
- 58 2134|Ilex hayatana|Ilex hayatana Loes.|50001309
- 59 2138|Ilex lonicerifolia var. matsudae|Ilex lonicerifolia var. matsudae Yamamoto|50053189
+*  45 564|Asplenium adiantum-nigrum|Asplenium adiantum-nigrum L.|26602479
+*  46 519|Cornopteris decurrenti-alata|Cornopteris decurrenti-alata (Hook.) Nakai|26609001
+*  47 534|Diplazium conterminum|Diplazium conterminum Christ|26611488
+*  48 548|Diplazium okinawaense|Diplazium okinawaense Tagawa|26611489
+*  49 655|Microsorum scolopendria|Microsorum scolopendria (Burm. f.) Copel.|26600232
+*  50 661|Polypodium atkinsonii|Polypodium atkinsonii C. Chr.|26623527
+*  51 671|Pyrrosia matsudai|Pyrrosia matsudai (Hayata) Tagawa|50051180
+*  52 488|Athyrium delavayi|Athyrium delavayi Christ|26618293
+*  53 512|Athyrium silvicola|Athyrium silvicola Tagawa|26611411
+*  54 2089|Rhus javanica var. roxburghii|Rhus javanica var. roxburghii (DC.) Rehd. & E.H. Wilson|1301122
+*  55 2094|Schinus terebinthifolia|Schinus terebinthifolia Raddi|1300216
+*  56 2096|Semecarpus gigantifolius|Semecarpus gigantifolius Vidal|1301208
+*  57 2820|Anodendron benthamianum|Anodendron benthamianum Hemsl.|1806045
+*  58 2134|Ilex hayatana|Ilex hayatana Loes.|50001309
+*  59 2138|Ilex lonicerifolia var. matsudae|Ilex lonicerifolia var. matsudae Yamamoto|50053189
