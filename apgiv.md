@@ -146,19 +146,17 @@ note: 比對密蘇里植物園 [Tropicos](http://tropicos.org) 資料庫
 | Diplachne       | Leptochloa        | 千金子屬        | 分類異動           |
 | Mariscus        | Cyperus           | 莎草屬          | 分類異動        |
 | Agropyron       | Elymus            | 批鹼草屬        |            |
-| Hemistepta      | Hemisteptia       | 泥胡菜屬        |            |
-| Geniostema      | Geniostoma        | 偽木荔枝屬      |            |
+| Hemistepta      | Hemisteptia       | 泥胡菜屬        | 屬名拼錯字           |
+| Geniostema      | Geniostoma        | 偽木荔枝屬      | 屬名拼錯字          |
 | Synostemon      | Sauropus          | 假葉下珠屬      |            |
 | Pasania         | Lithocarpus       | 石櫟屬          |            |
 | Microsorium     | Microsorum        | 星蕨屬          |            |
 | Molineria       | Curculigo         | 仙茅屬          |            |
-| Metha           | Mentha            | 薄荷屬          |            |
 | Codariocalyx    | Codoriocalyx      | 舞草屬          |            |
 | Trianthemum     | Trianthema        | 假海馬齒屬      |            |
 | Torulinium      | Cyperus           | 莎草屬          |            |
 | Pachyrrhizus    | Pachyrhizus       | 豆薯屬          |            |
 | Gelonium        | Suregada          | 白樹屬          |            |
-| Parsonia        | Parsonsia         | 爬森藤屬        |            |
 | Pergularia      | Asclepias         | 尖尾鳳屬        |            |
 | Zizyphus        | Ziziphus          | 棗屬            |            |
 | Radermachia     | Radermachera      | 山菜豆屬        | 拼錯          |
