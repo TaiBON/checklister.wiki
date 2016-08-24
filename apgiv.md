@@ -127,12 +127,34 @@ note: 比對密蘇里植物園 [Tropicos](http://tropicos.org) 資料庫
 | [40029181](http://tropicos.org/Name/40029181)    | Dianella          | 桔梗蘭屬   | Xanthorrhoeaceae | Asphodelaceae |     |   
 | [40023307](http://tropicos.org/Name/40023307)    | Hemerocallis      | 萱草屬     | Xanthorrhoeaceae | Asphodelaceae |     |   
 | [40010612](http://tropicos.org/Name/40010612)    | Aloe              | 蘆薈屬     | Xanthorrhoeaceae | Asphodelaceae |     |   
-| [50117830](http://tropicos.org/Name/50117830)    | Heteropolygonatum | 異黃精屬   | Asparagaceae     | Liliaceae     | 待確認    |   
 | [40000292](http://tropicos.org/Name/40000292)    | Camptotheca       | 喜樹屬     | Cornaceae        | Nyssaceae     |     |   
 | [40026193](http://tropicos.org/Name/40026193)    | Rivina            | 珊瑚珠屬   | Phytolaccaceae   | Petiveriaceae |     |                                                                                                                                        
 
 [csv](https://gist.github.com/mutolisp/b4d4dfe47f53e437dd7ea627e022757a)
 
+### 臺灣紫草目的處理
+
+* 紫草科(Boraginaceae _sensu stricto_)
+  * _Bothriospermum_ (細纍子草屬)
+  * _Cynoglossum_ (琉璃草屬)
+  * _Lithospermum_ (紫草屬)
+  * _Myosotis_ (勿忘草屬)
+  * _Symphytum_ (聚合草屬)
+  * _Thyrocarpus_ (盾果草屬)
+  * _Trichodesma_ (碧果草屬)
+  * _Trigonotis_ (附地草屬)
+
+* 厚殼樹科(Ehretiaceae)
+  * _Ehretia_(厚殼樹屬) 包含 _Carmona_(滿福木屬)
+
+* 生果草科(Coldeniaceae)
+  * _Coldenia_ (生果草屬)
+
+* 破布子科(Cordiaceae)
+  * _Cordia_ (破布子屬)
+
+* 天芹菜科(Heliotropiaceae)
+  * _Heliotropium_ 天芹菜屬 包含 _Tournefortia_ (紫丹屬)
 
 
 ## 4. 資料庫更新細節
@@ -140,7 +162,9 @@ note: 比對密蘇里植物園 [Tropicos](http://tropicos.org) 資料庫
 * 將 LAPG 科的編號對應至資料表中
 * 和 APGIV 做對照
 
-## 4. Reference:
+## 5. Reference:
+
+* Luebert, F., Cecchi, L., Frohlich, M. W., & Gottschling, M. (2016). Familial classification of the Boraginales. Taxon, 65(3), 502–522. http://doi.org/10.12705/653.5
 
 * The Angiosperm Phylogeny Group. (2016). An update of the Angiosperm Phylogeny Group classification for the orders and families of flowering plants: APG IV. Botanical Journal of the Linnean Society, 181(1), 1–20. http://doi.org/10.1111/boj.12385
 
