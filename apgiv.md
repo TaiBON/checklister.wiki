@@ -132,6 +132,39 @@ note: 比對密蘇里植物園 [Tropicos](http://tropicos.org) 資料庫
 
 [csv](https://gist.github.com/mutolisp/b4d4dfe47f53e437dd7ea627e022757a)
 
+
+| genus_floratw   | genus_apg3        | genus_apg3_zh   | note   |
+|-----------------|-------------------|-----------------|------------|
+| Abelia          | Linnaea           | 六道木屬        |            |
+| Smilacina       | Maianthemum       | 舞鶴草屬        |  分類異動          |
+| Polygonatum     | Heteropolygonatum | 異黃精屬        |  分類異動，僅有臺灣黃精更動          |
+| Oreomyrrhis     | Chaerophyllum     | 山薰香屬        |  分類異動        |
+| Adenia          | Modecca           | 假西番蓮屬      |  Adenia formosana nom. invalid          |
+| Pomatocalpa     | Cleisostoma       | 隔距蘭屬        |  部分物種異動         |
+| Agave           | Furcraea          | 萬年麻屬        |  分類異動          |
+| Heterosmilax    | Smilax            | 菝葜屬          | 分類異動           |
+| Diplachne       | Leptochloa        | 千金子屬        | 分類異動           |
+| Mariscus        | Cyperus           | 莎草屬          | 分類異動        |
+| Agropyron       | Elymus            | 批鹼草屬        |            |
+| Hemistepta      | Hemisteptia       | 泥胡菜屬        |            |
+| Geniostema      | Geniostoma        | 偽木荔枝屬      |            |
+| Synostemon      | Sauropus          | 假葉下珠屬      |            |
+| Pasania         | Lithocarpus       | 石櫟屬          |            |
+| Microsorium     | Microsorum        | 星蕨屬          |            |
+| Molineria       | Curculigo         | 仙茅屬          |            |
+| Metha           | Mentha            | 薄荷屬          |            |
+| Codariocalyx    | Codoriocalyx      | 舞草屬          |            |
+| Trianthemum     | Trianthema        | 假海馬齒屬      |            |
+| Torulinium      | Cyperus           | 莎草屬          |            |
+| Pachyrrhizus    | Pachyrhizus       | 豆薯屬          |            |
+| Gelonium        | Suregada          | 白樹屬          |            |
+| Parsonia        | Parsonsia         | 爬森藤屬        |            |
+| Pergularia      | Asclepias         | 尖尾鳳屬        |            |
+| Zizyphus        | Ziziphus          | 棗屬            |            |
+| Radermachia     | Radermachera      | 山菜豆屬        | 拼錯          |
+
+
+
 ### 臺灣紫草目的處理
 
 * 紫草科(Boraginaceae _sensu stricto_)
